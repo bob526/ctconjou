@@ -1,0 +1,2709 @@
+{
+  "description": "會議對應經全名核對，排除 FSE、ISWC 縮寫碰撞；等級僅取自系上 ODS/PDF。期刊縮寫及更名由本機表格補充，可自行擴充。",
+  "ccf_source": "https://github.com/ccfddl/ccf-deadlines",
+  "ccf_commit": "ddde60beb8625f665d3156aa017be2cb4ab45310",
+  "groups": [
+    {
+      "kind": "conference",
+      "targets": [
+        "STOC - ACM Symposium on Theory of Computing"
+      ],
+      "aliases": [
+        "ACM Symposium on the Theory of Computing",
+        "STOC"
+      ],
+      "paths": [
+        "conference/CT/stoc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "FOCS - IEEE Symposium on Foundations of Computer Science"
+      ],
+      "aliases": [
+        "FOCS",
+        "IEEE Symposium on Foundations of Computer Science"
+      ],
+      "paths": [
+        "conference/CT/focs.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SODA - Symposium on Discrete Algorithms"
+      ],
+      "aliases": [
+        "ACM-SIAM Symposium on Discrete Algorithms",
+        "SODA"
+      ],
+      "paths": [
+        "conference/CT/soda.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "LICS - Logic in Computer Science"
+      ],
+      "aliases": [
+        "IEEE Symposium on Logic in Computer Science",
+        "LICS"
+      ],
+      "paths": [
+        "conference/CT/lics.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CCC - IEEE Conference on Computational Complexity"
+      ],
+      "aliases": [
+        "CCC",
+        "Computational Complexity Conference"
+      ],
+      "paths": [
+        "conference/CT/ccc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SOCG -- ACM Symposium on Computational Geometry"
+      ],
+      "aliases": [
+        "International Symposium on Computational Geometry",
+        "SOCG"
+      ],
+      "paths": [
+        "conference/CT/socg.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "AAAI - National Conference on Artificial Intelligence"
+      ],
+      "aliases": [
+        "AAAI",
+        "AAAI Conference on Artificial Intelligence"
+      ],
+      "paths": [
+        "conference/AI/aaai.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IJCAI - International Joint Conference on Artificial Intelligence"
+      ],
+      "aliases": [
+        "IJCAI",
+        "International Joint Conference on Artificial Intelligence"
+      ],
+      "paths": [
+        "conference/AI/ijcai.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICML - International Conference on Machine Learning"
+      ],
+      "aliases": [
+        "ICML",
+        "International Conference on Machine Learning"
+      ],
+      "paths": [
+        "conference/AI/icml.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICLR - International Conference on Learning Representations"
+      ],
+      "aliases": [
+        "ICLR",
+        "International Conference on Learning Representations"
+      ],
+      "paths": [
+        "conference/AI/iclr.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICCV - International Conference on Computer Vision"
+      ],
+      "aliases": [
+        "ICCV",
+        "IEEE International Conference on Computer Vision"
+      ],
+      "paths": [
+        "conference/AI/iccv.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CVPR - Computer Vision and Pattern Recognition"
+      ],
+      "aliases": [
+        "CVPR",
+        "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+      ],
+      "paths": [
+        "conference/AI/cvpr.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "European Conference on Computer Vision (ECCV)"
+      ],
+      "aliases": [
+        "ECCV",
+        "European Conference on Computer Vision"
+      ],
+      "paths": [
+        "conference/AI/eccv.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICDE - International Conference on Data Engineering"
+      ],
+      "aliases": [
+        "ICDE",
+        "IEEE International Conference on Data Engineering"
+      ],
+      "paths": [
+        "conference/DB/icde.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "VLDB - Very Large Data Bases"
+      ],
+      "aliases": [
+        "International Conference on Very Large Data Bases",
+        "VLDB"
+      ],
+      "paths": [
+        "conference/DB/vldb.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "PODS - Symposium on Principles of Database Systems"
+      ],
+      "aliases": [
+        "ACM Symposium on Principles of Database Systems",
+        "PODS"
+      ],
+      "paths": [
+        "conference/DB/pods.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SIGMOD - International Conference on Management of Data"
+      ],
+      "aliases": [
+        "ACM Conference on Management of Data",
+        "SIGMOD"
+      ],
+      "paths": [
+        "conference/DB/sigmod.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SIGIR - Research and Development in Information Retrieval"
+      ],
+      "aliases": [
+        "International Conference on Research on Development in Information Retrieval",
+        "SIGIR"
+      ],
+      "paths": [
+        "conference/DB/sigir.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "WWW - World Wide Web Conference"
+      ],
+      "aliases": [
+        "International World Wide Web Conferences",
+        "WWW"
+      ],
+      "paths": [
+        "conference/MX/www.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "PODC - Symposium on Principles of Distributed Computing"
+      ],
+      "aliases": [
+        "ACM Symposium on Principles of Distributed Computing",
+        "PODC"
+      ],
+      "paths": [
+        "conference/DS/podc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICDCS - International Conference on Distributed Computing Systems"
+      ],
+      "aliases": [
+        "ICDCS",
+        "IEEE International Conference on Distributed Computing Systems"
+      ],
+      "paths": [
+        "conference/DS/icdcs.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "PPoPP - Principles and Practice of Parallel Programming"
+      ],
+      "aliases": [
+        "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
+        "PPoPP"
+      ],
+      "paths": [
+        "conference/DS/ppopp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "DAC - Design Automation Conference"
+      ],
+      "aliases": [
+        "DAC",
+        "Design Automation Conference"
+      ],
+      "paths": [
+        "conference/DS/dac.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICCAD - International Conference on Computer Aided Design"
+      ],
+      "aliases": [
+        "ICCAD",
+        "IEEE/ACM International Conference on Computer-Aided Design"
+      ],
+      "paths": [
+        "conference/DS/iccad.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ISCA - International Symposium on Computer Architecture"
+      ],
+      "aliases": [
+        "ISCA",
+        "International Symposium on Computer Architecture"
+      ],
+      "paths": [
+        "conference/DS/isca.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "MICRO - International Symposium on Microarchitecture"
+      ],
+      "aliases": [
+        "IEEE/ACM International Symposium on Microarchitecture",
+        "MICRO"
+      ],
+      "paths": [
+        "conference/DS/micro.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ASPLOS - Architectural Support for Programming Languages and Operating Systems"
+      ],
+      "aliases": [
+        "ASPLOS",
+        "International Conference on Architectural Support for Programming Languages and Operating Systems"
+      ],
+      "paths": [
+        "conference/DS/asplos.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "HPCA - International Symposium on High-Performance Computer Architecture"
+      ],
+      "aliases": [
+        "HPCA",
+        "IEEE International Symposium on High-Performance Computer Architecture"
+      ],
+      "paths": [
+        "conference/DS/hpca.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CHI - Computer Human Interaction"
+      ],
+      "aliases": [
+        "ACM Conference on Human Factors in Computing Systems",
+        "CHI"
+      ],
+      "paths": [
+        "conference/HI/chi.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CSCW - Conference on Computer Supported Cooperative Work"
+      ],
+      "aliases": [
+        "ACM Conference on Computer Supported Cooperative Work and Social Computing",
+        "CSCW"
+      ],
+      "paths": [
+        "conference/HI/cscw.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "UIST - User Interface Software and Technology"
+      ],
+      "aliases": [
+        "ACM Symposium on User Interface Software and Technology",
+        "UIST"
+      ],
+      "paths": [
+        "conference/HI/uist.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "UAI - Uncertainty in Artificial Intelligence"
+      ],
+      "aliases": [
+        "Conference on Uncertainty in Artificial Intelligence",
+        "UAI"
+      ],
+      "paths": [
+        "conference/AI/uai.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "DCC - Data Compression Conference"
+      ],
+      "aliases": [
+        "DCC",
+        "Data Compression Conference"
+      ],
+      "paths": [
+        "conference/CG/dcc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ACL - Meeting of the Association for Computational Linguistics"
+      ],
+      "aliases": [
+        "ACL",
+        "Annual Meeting of the Association for Computational Linguistics"
+      ],
+      "paths": [
+        "conference/AI/acl.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EMNLP-Empirical Methods in Natural Language Processing"
+      ],
+      "aliases": [
+        "EMNLP",
+        "The annual Conference on Empirical Methods in Natural Language Processing"
+      ],
+      "paths": [
+        "conference/AI/emnlp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "NAACL-North American Chapter of the Association for Computational Linguistics"
+      ],
+      "aliases": [
+        "NAACL",
+        "The Annual Conference of the North American Chapter of the Association for Computational Linguistics"
+      ],
+      "paths": [
+        "conference/AI/naacl.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "MOBICOM - Mobile Computing and Networking"
+      ],
+      "aliases": [
+        "ACM Annual International Conference On Mobile Computing And Networking",
+        "MobiCom"
+      ],
+      "paths": [
+        "conference/NW/mobicom.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SIGCOMM - ACM SIGCOMM Conference"
+      ],
+      "aliases": [
+        "ACM International Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+        "SIGCOMM"
+      ],
+      "paths": [
+        "conference/NW/sigcomm.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "INFOCOM - IEEE INFOCOM"
+      ],
+      "aliases": [
+        "IEEE International Conference on Computer Communications",
+        "INFOCOM"
+      ],
+      "paths": [
+        "conference/NW/infocom.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "MobiHoc - Mobile Ad Hoc Networking and Computing"
+      ],
+      "aliases": [
+        "International Symposium on Mobile Ad Hoc Networking and Computing",
+        "MobiHoc"
+      ],
+      "paths": [
+        "conference/NW/mobihoc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SIGMETRICS - Measurement and Modeling of Computer Systems"
+      ],
+      "aliases": [
+        "ACM Special Interest Group on Measurement and Evaluation",
+        "SIGMETRICS"
+      ],
+      "paths": [
+        "conference/DS/sigmetrics.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "OSDI - Operating Systems Design and Implementation"
+      ],
+      "aliases": [
+        "OSDI",
+        "USENIX Symposium on Operating Systems Design and Implementation"
+      ],
+      "paths": [
+        "conference/SE/osdi.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SOSP - Symposium on Operating Systems Principles"
+      ],
+      "aliases": [
+        "ACM Symposium on Operating Systems Principles",
+        "SOSP"
+      ],
+      "paths": [
+        "conference/SE/sosp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "RTSS - IEEE Real-Time Systems Symposium"
+      ],
+      "aliases": [
+        "RTSS",
+        "The IEEE Real-Time Systems Symposium"
+      ],
+      "paths": [
+        "conference/MX/rtss.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EuroSys-European Conference on Computer Systems"
+      ],
+      "aliases": [
+        "EuroSys",
+        "European Conference on Computer Systems"
+      ],
+      "paths": [
+        "conference/DS/eurosys.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EMSOFT-International Conference on Embedded Software",
+        "EMSOFT - International Workshop on Embedded Systems"
+      ],
+      "aliases": [
+        "EMSOFT",
+        "International Conference on Embedded Software"
+      ],
+      "paths": [
+        "conference/MX/emsoft.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "POPL - Symposium on Principles of Programming Languages"
+      ],
+      "aliases": [
+        "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
+        "POPL"
+      ],
+      "paths": [
+        "conference/SE/popl.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ECOOP - European Conference on Object-Oriented Programming"
+      ],
+      "aliases": [
+        "ECOOP",
+        "European Conference on Object-Oriented Programming"
+      ],
+      "paths": [
+        "conference/SE/ecoop.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "PLDI - SIGPLAN Conference on Programming Language Design and Implementation"
+      ],
+      "aliases": [
+        "ACM SIGPLAN Conference on Programming Language Design & Implementation",
+        "PLDI"
+      ],
+      "paths": [
+        "conference/SE/pldi.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CRYPTO - International Crytology Conference"
+      ],
+      "aliases": [
+        "CRYPTO",
+        "International Cryptology Conference"
+      ],
+      "paths": [
+        "conference/SC/crypto.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "S&P - IEEE Symposium on Security and Privacy"
+      ],
+      "aliases": [
+        "IEEE S&P",
+        "IEEE SP",
+        "IEEE Symposium on Security and Privacy",
+        "Oakland",
+        "S&P"
+      ],
+      "paths": [
+        "conference/SC/sp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CCS - Computer and Communications Security"
+      ],
+      "aliases": [
+        "ACM Conference on Computer and Communications Security",
+        "CCS"
+      ],
+      "paths": [
+        "conference/SC/ccs.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EUROCRYPT - Theory and Application of Cryptographic Techniques"
+      ],
+      "aliases": [
+        "EUROCRYPT",
+        "European Cryptology Conference"
+      ],
+      "paths": [
+        "conference/SC/eurocrypt.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "USENIX Security Symposium"
+      ],
+      "aliases": [
+        "USENIX Security",
+        "USENIX Security Symposium"
+      ],
+      "paths": [
+        "conference/SC/uss.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "DSN - Dependable Systems and Networks"
+      ],
+      "aliases": [
+        "DSN",
+        "International Conference on Dependable Systems and Networks"
+      ],
+      "paths": [
+        "conference/SC/dsn.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CAV - Computer Aided Verification"
+      ],
+      "aliases": [
+        "CAV",
+        "International Conference on Computer-Aided Verification"
+      ],
+      "paths": [
+        "conference/CT/cav.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICSE - International Conference on Software Engineering"
+      ],
+      "aliases": [
+        "ICSE",
+        "International Conference on Software Engineering"
+      ],
+      "paths": [
+        "conference/SE/icse.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "COLT - Computational Learning Theory"
+      ],
+      "aliases": [
+        "Annual Conference on Learning Theory",
+        "COLT"
+      ],
+      "paths": [
+        "conference/AI/colt.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CONCUR - International Conference on Concurrency Theory"
+      ],
+      "aliases": [
+        "CONCUR",
+        "International Conference on Concurrency Theory"
+      ],
+      "paths": [
+        "conference/CT/concur.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ESA -- European Symposium on Algorithm"
+      ],
+      "aliases": [
+        "ESA",
+        "European Symposium on Algorithms"
+      ],
+      "paths": [
+        "conference/CT/esa.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICALP - International Congress of Mathematicans"
+      ],
+      "aliases": [
+        "EATCS International Colloquium on Automata, Languages, and Programming",
+        "ICALP"
+      ],
+      "paths": [
+        "conference/CT/icalp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "COCOON - International Computing and Combinatorics Conference"
+      ],
+      "aliases": [
+        "COCOON",
+        "International Computing and Combinatorics Conference"
+      ],
+      "paths": [
+        "conference/CT/cocoon.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IEEE International Symposium on Information Theory"
+      ],
+      "aliases": [
+        "IEEE International Symposium on Information Theory",
+        "ISIT"
+      ],
+      "paths": [
+        "conference/CT/isit.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "KR - Principles of Knowledge Representation and Reasoning"
+      ],
+      "aliases": [
+        "International Conference on Principles of Knowledge Representation and Reasoning",
+        "KR"
+      ],
+      "paths": [
+        "conference/AI/kr.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICRA - International Conference on Robotics and Automation"
+      ],
+      "aliases": [
+        "ICRA",
+        "IEEE International Conference on Robotics and Automation"
+      ],
+      "paths": [
+        "conference/AI/icra.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "AAMAS - Autonomous Agents & Multiagent systems"
+      ],
+      "aliases": [
+        "AAMAS",
+        "International Conference on Autonomous Agents and Multiagent Systems"
+      ],
+      "paths": [
+        "conference/AI/aamas.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ACM SIGEVO Genetic and Evolutionary Computation Conference (GECCO)"
+      ],
+      "aliases": [
+        "GECCO",
+        "Genetic and Evolutionary Computation Conference"
+      ],
+      "paths": [
+        "conference/AI/gecco.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IEEE Congress on Evolutionary Computation(CEC)"
+      ],
+      "aliases": [
+        "IEEE CEC",
+        "IEEE Congress on Evolutionary Computation"
+      ],
+      "paths": [
+        "conference/AI/cec.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IROS - IEEE/RSJ International Conference on Intelligent Robots and Systems"
+      ],
+      "aliases": [
+        "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+        "IROS"
+      ],
+      "paths": [
+        "conference/AI/iros.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ACM/Eurographics Symposium on Computer Animation (SCA)"
+      ],
+      "aliases": [
+        "ACM SIGGRAPH/Eurographics Symposium on Computer Animation",
+        "SCA"
+      ],
+      "paths": [
+        "conference/CG/sca.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EGSR - Eurographics Symposium on Rendering"
+      ],
+      "aliases": [
+        "EGSR",
+        "Eurographics Symposium on Rendering"
+      ],
+      "paths": [
+        "conference/CG/egsr.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "GI - Graphics Interface"
+      ],
+      "aliases": [
+        "GI",
+        "Graphics Interface"
+      ],
+      "paths": [
+        "conference/HI/gi.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "BMVC - British Machine Vision Conference"
+      ],
+      "aliases": [
+        "BMVC",
+        "British Machine Vision Conference"
+      ],
+      "paths": [
+        "conference/AI/bmvc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CIKM - International Conference on Information and Knowledge Management"
+      ],
+      "aliases": [
+        "ACM International Conference on Information and Knowledge Management",
+        "CIKM"
+      ],
+      "paths": [
+        "conference/DB/cikm.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICDM - IEEE International Conference on Data Mining"
+      ],
+      "aliases": [
+        "ICDM",
+        "IEEE International Conference on Data Mining"
+      ],
+      "paths": [
+        "conference/DB/icdm.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICDT - International Conference on Database Theory"
+      ],
+      "aliases": [
+        "ICDT",
+        "International Conference on Database Theory"
+      ],
+      "paths": [
+        "conference/DB/icdt.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EDBT - Extending Database Technology"
+      ],
+      "aliases": [
+        "EDBT",
+        "International Conference on Extending Database Technology"
+      ],
+      "paths": [
+        "conference/DB/edbt.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "WSDM - ACM International Conference on Web Search and Data Mining"
+      ],
+      "aliases": [
+        "International Conference on Web Search and Data Mining",
+        "WSDM"
+      ],
+      "paths": [
+        "conference/DB/wsdm.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SPAA - ACM Symposium on Parallel Algorithms and Architectures"
+      ],
+      "aliases": [
+        "ACM Symposium on Parallelism in Algorithms and Architectures",
+        "SPAA"
+      ],
+      "paths": [
+        "conference/DS/spaa.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICS - International Conference on Supercomputing"
+      ],
+      "aliases": [
+        "ACM International Conference on Supercomputing",
+        "ICS"
+      ],
+      "paths": [
+        "conference/DS/ics.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SC - Supercomputing Conference"
+      ],
+      "aliases": [
+        "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+        "SC"
+      ],
+      "paths": [
+        "conference/DS/sc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "HPDC - IEEE International Symposium on High Performance Distributed Computing"
+      ],
+      "aliases": [
+        "ACM Symposium on High-Performance Parallel and Distributed Computing",
+        "HPDC"
+      ],
+      "paths": [
+        "conference/DS/hpdc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICPP"
+      ],
+      "aliases": [
+        "ICPP",
+        "International Conference on Parallel Processing"
+      ],
+      "paths": [
+        "conference/DS/icpp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ISPD - International Symposium on Physical Design"
+      ],
+      "aliases": [
+        "ISPD",
+        "International Symposium on Physical Design"
+      ],
+      "paths": [
+        "conference/DS/ispd.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "DATE - Design, Automation and Test in Europe Conference"
+      ],
+      "aliases": [
+        "DATE",
+        "Design, Automation & Test in Europe"
+      ],
+      "paths": [
+        "conference/DS/date.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "PACT - International Conference on Parallel Architectures and Compilation Techniques"
+      ],
+      "aliases": [
+        "International Conference on Parallel Architectures and Compilation Techniques",
+        "PACT"
+      ],
+      "paths": [
+        "conference/DS/pact.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ECSCW - European Conference on Computer Supported Cooperative Work"
+      ],
+      "aliases": [
+        "ECSCW",
+        "European Conference on Computer Supported Cooperative Work"
+      ],
+      "paths": [
+        "conference/HI/ecscw.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "MobileHCI-International Conference on Human-Computer Interaction with Mobile Devices and Services"
+      ],
+      "aliases": [
+        "ACM International Conference on Mobile Human-Computer Interaction",
+        "MobileHCI"
+      ],
+      "paths": [
+        "conference/HI/mobilehci.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICPR - International Conference on Pattern Recognition"
+      ],
+      "aliases": [
+        "ICPR",
+        "International Conference on Pattern Recognition"
+      ],
+      "paths": [
+        "conference/AI/icpr.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ACML - Asian Conference on Machine Learning"
+      ],
+      "aliases": [
+        "ACML",
+        "Asian Conference on Machine Learning"
+      ],
+      "paths": [
+        "conference/AI/acml.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IJCNN- International Joint Conference on Neural Networks"
+      ],
+      "aliases": [
+        "IJCNN",
+        "International Joint Conference on Neural Networks"
+      ],
+      "paths": [
+        "conference/AI/ijcnn.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICIP - International Conference on Image Processing"
+      ],
+      "aliases": [
+        "ICIP",
+        "The IEEE International Conference on Image Processing"
+      ],
+      "paths": [
+        "conference/CG/icip.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IEEE International Conference on Multimedia & Expo (ICME)"
+      ],
+      "aliases": [
+        "ICME",
+        "The IEEE International Conference on Multimedia & Expo"
+      ],
+      "paths": [
+        "conference/CG/icme.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICMR-ACM International Conference on Multimedia Retrieval (long papers)"
+      ],
+      "aliases": [
+        "ACM SIGMM International Conference on Multimedia Retrieval",
+        "ICMR"
+      ],
+      "paths": [
+        "conference/CG/icmr.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICASSP - International Conference on Acoustics, Speech, and Signal Processing"
+      ],
+      "aliases": [
+        "ICASSP",
+        "IEEE International Conference on Acoustics, Speech, and Signal Processing"
+      ],
+      "paths": [
+        "conference/CG/icassp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "EACL-Conference of the European Chapter of the Association for Computational Linguistics"
+      ],
+      "aliases": [
+        "EACL",
+        "The Annual Conference of the European Chapter of the Association for Computational Linguistics"
+      ],
+      "paths": [
+        "conference/AI/eacl.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "COLING-International Conference on Computational Linguistics"
+      ],
+      "aliases": [
+        "COLING",
+        "International Conference on Computational Linguistics"
+      ],
+      "paths": [
+        "conference/AI/coling.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "Conference on Language Modeling (COLM)"
+      ],
+      "aliases": [
+        "COLM",
+        "Conference on Language Modeling"
+      ],
+      "paths": [
+        "conference/AI/colm.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SenSys - Conference On Embedded Networked Sensor Systems"
+      ],
+      "aliases": [
+        "ACM Conference on Embedded Networked Sensor Systems",
+        "SenSys"
+      ],
+      "paths": [
+        "conference/NW/sensys.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICNP - International Conference on Network Protocols"
+      ],
+      "aliases": [
+        "ICNP",
+        "IEEE International Conference on Network Protocols"
+      ],
+      "paths": [
+        "conference/NW/icnp.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "WCNC - IEEE Wireless Communications & Networking Conference"
+      ],
+      "aliases": [
+        "IEEE Wireless Communications and Networking Conference",
+        "WCNC"
+      ],
+      "paths": [
+        "conference/NW/wcnc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "MobiSys"
+      ],
+      "aliases": [
+        "ACM International Conference on Mobile Systems, Applications, and Services",
+        "MobiSys"
+      ],
+      "paths": [
+        "conference/NW/mobisys.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICC - IEEE International Conference on Communications"
+      ],
+      "aliases": [
+        "ICC",
+        "IEEE International Conference on Communications"
+      ],
+      "paths": [
+        "conference/NW/icc.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "GLOBECOM- IEEE Global Communications Conference"
+      ],
+      "aliases": [
+        "GLOBECOM",
+        "IEEE Global Communications Conference"
+      ],
+      "paths": [
+        "conference/NW/globecom.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IEEE/IFIP Network Operations and Management Symposium (NOMS)"
+      ],
+      "aliases": [
+        "IEEE/IFIP Network Operations and Management Symposium",
+        "NOMS"
+      ],
+      "paths": [
+        "conference/SC/noms.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "HotOS(WWOS) - Workshop on Workstation Operating Systems"
+      ],
+      "aliases": [
+        "HotOS",
+        "USENIX Workshop on Hot Topics in Operating Systems"
+      ],
+      "paths": [
+        "conference/SE/hotos.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "USENIX Conference on File and Storage Technologies"
+      ],
+      "aliases": [
+        "FAST",
+        "USENIX Conference on File and Storage Technologies"
+      ],
+      "paths": [
+        "conference/DS/fast.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "RTAS - IEEE Real Time Technology and Applications Symposium"
+      ],
+      "aliases": [
+        "IEEE Real-Time and Embedded Technology and Applications Symposium",
+        "RTAS"
+      ],
+      "paths": [
+        "conference/DS/rtas.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "OOPSLA - Conference on Object-Oriented PL"
+      ],
+      "aliases": [
+        "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+        "OOPSLA"
+      ],
+      "paths": [
+        "conference/SE/oopsla.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "NDSS - Network and Distributed System Security Symposium"
+      ],
+      "aliases": [
+        "NDSS",
+        "Network and Distributed System Security (NDSS) Symposium"
+      ],
+      "paths": [
+        "conference/SC/ndss.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CSFW - Computer Security Foundations Workshop"
+      ],
+      "aliases": [
+        "CSF",
+        "CSFW",
+        "IEEE Computer Security Foundations Symposium"
+      ],
+      "paths": [
+        "conference/SC/csfw.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ASIACRYPT - ASIACRYPT"
+      ],
+      "aliases": [
+        "ASIACRYPT",
+        "International Conference on the Theory and Application of Cryptology and Information Security"
+      ],
+      "paths": [
+        "conference/SC/asiacrypt.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CHES - Cryptographic Hardware and Embedded Systems"
+      ],
+      "aliases": [
+        "CHES",
+        "International Conference on Cryptographic Hardware and Embedded Systems"
+      ],
+      "paths": [
+        "conference/SC/ches.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "FSE - Fast Software Encryption"
+      ],
+      "aliases": [
+        "FSE",
+        "Fast Software Encryption"
+      ],
+      "paths": [
+        "conference/SC/fse.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ASIACCS: ACM Symposium on Information, Computer and Communications Security"
+      ],
+      "aliases": [
+        "Asia Conference on Computer and Communications Security",
+        "AsiaCCS"
+      ],
+      "paths": [
+        "conference/SC/asiaccs.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ASE - Automated Software Engineering"
+      ],
+      "aliases": [
+        "ASE",
+        "International Conference on Automated Software Engineering"
+      ],
+      "paths": [
+        "conference/SE/ase.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI)"
+      ],
+      "aliases": [
+        "International Conference on Medical Image Computing and Computer Assisted Intervention",
+        "MICCAI"
+      ],
+      "paths": [
+        "conference/MX/miccai.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "NIPS - Neural Information Processing Systems"
+      ],
+      "aliases": [
+        "Conference on Neural Information Processing Systems",
+        "NIPS",
+        "NeurIPS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SIGGRAPH - Annual Conference on Computer Graphics"
+      ],
+      "aliases": [
+        "ACM SIGGRAPH",
+        "ACM SIGGRAPH Annual Conference"
+      ],
+      "paths": [
+        "conference/CG/sig.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "SIGGRAPH Asia"
+      ],
+      "aliases": [
+        "ACM SIGGRAPH ASIA",
+        "ACM SIGGRAPH Annual Conference in Asia"
+      ],
+      "paths": [
+        "conference/CG/siga.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "IEEE Visualization"
+      ],
+      "aliases": [
+        "IEEE VIS",
+        "IEEE Visualization Conference",
+        "VIS"
+      ],
+      "paths": [
+        "conference/CG/vis.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "KDD - Knowledge Discovery and Data Mining"
+      ],
+      "aliases": [
+        "ACM Knowledge Discovery and Data Mining",
+        "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+        "KDD",
+        "SIGKDD"
+      ],
+      "paths": [
+        "conference/DB/sigkdd.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "MM - ACM Multimedia Conference"
+      ],
+      "aliases": [
+        "ACM International Conference on Multimedia",
+        "ACM MM",
+        "ACM Multimedia"
+      ],
+      "paths": [
+        "conference/CG/mm.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "USENIX - USENIX Technical Conference"
+      ],
+      "aliases": [
+        "ATC",
+        "USENIX ATC",
+        "USENIX Annual Technical Conference"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICLP/JICSLP) International Conference on Logic programming"
+      ],
+      "aliases": [
+        "ICLP",
+        "International Conference on Logic Programming",
+        "JICSLP"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "UbiComp(HUC) - Ubiquitous Computing/Handheld and Ubiquitous Computing"
+      ],
+      "aliases": [
+        "HUC",
+        "UbiComp"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "CGO - Symposium on Code Generation and Optimization"
+      ],
+      "aliases": [
+        "IEEE/ACM CGO",
+        "The International Symposium on Code Generation and Optimization"
+      ],
+      "paths": [
+        "conference/DS/cgo.yml"
+      ]
+    },
+    {
+      "kind": "conference",
+      "targets": [
+        "ICSM - International Conference on Software Maintenance"
+      ],
+      "aliases": [
+        "ICSME",
+        "International Conference on Software Maintenance and Evolution"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Computing Surveys"
+      ],
+      "aliases": [
+        "ACM CSUR",
+        "CSUR"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Journal of the ACM"
+      ],
+      "aliases": [
+        "JACM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Algorithms"
+      ],
+      "aliases": [
+        "ACM TALG",
+        "TALG"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Architecture and Code Optimization"
+      ],
+      "aliases": [
+        "ACM TACO",
+        "TACO"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Computer Systems"
+      ],
+      "aliases": [
+        "ACM TOCS",
+        "TOCS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Database Systems"
+      ],
+      "aliases": [
+        "ACM TODS",
+        "TODS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Design Automation of Electronic Systems"
+      ],
+      "aliases": [
+        "TODAES"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Embedded Computing Systems"
+      ],
+      "aliases": [
+        "TECS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Graphics"
+      ],
+      "aliases": [
+        "ACM TOG",
+        "TOG"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Information and System Security"
+      ],
+      "aliases": [
+        "ACM Transactions on Privacy and Security",
+        "TISSEC",
+        "TOPS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Information Systems"
+      ],
+      "aliases": [
+        "TOIS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Internet Technology"
+      ],
+      "aliases": [
+        "TOIT"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Knowledge Discovery from Data"
+      ],
+      "aliases": [
+        "TKDD"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Mathematical Software"
+      ],
+      "aliases": [
+        "TOMS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Modeling and Computer Simulation"
+      ],
+      "aliases": [
+        "TOMACS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Multimedia Computing, Communications and Applications"
+      ],
+      "aliases": [
+        "TOMM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Programming Languages and Systems"
+      ],
+      "aliases": [
+        "TOPLAS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Sensor Networks"
+      ],
+      "aliases": [
+        "TOSN"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Software Engineering and Methodology"
+      ],
+      "aliases": [
+        "TOSEM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Storage"
+      ],
+      "aliases": [
+        "TOS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Trans. on Computer-Human Interaction"
+      ],
+      "aliases": [
+        "TOCHI"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Internet of Things Journal"
+      ],
+      "aliases": [
+        "IOTJ",
+        "IoT-J"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Communications Letters"
+      ],
+      "aliases": [
+        "CL",
+        "IEEE CL"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Wireless Communications Letters"
+      ],
+      "aliases": [
+        "WCL"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Journal on Selected Areas in Communications"
+      ],
+      "aliases": [
+        "JSAC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE/OSA Journal of Lightwave Technology"
+      ],
+      "aliases": [
+        "JLT"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE/OSA Journal of Optical Communications and Networking"
+      ],
+      "aliases": [
+        "JOCN"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Signal Processing Letter"
+      ],
+      "aliases": [
+        "IEEE Signal Processing Letters",
+        "SPL"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Proceedings of the IEEE"
+      ],
+      "aliases": [
+        "Proc IEEE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE/ACM Trans. on Audio Speech and Language Processing"
+      ],
+      "aliases": [
+        "IEEE ACM Transactions on Audio, Speech, and Language Processing",
+        "TASL",
+        "TASLP"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Automatic Control"
+      ],
+      "aliases": [
+        "TAC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Automation Science and Engineering"
+      ],
+      "aliases": [
+        "TASE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Biomedical Engineering"
+      ],
+      "aliases": [
+        "TBME"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Circuits and Systems I-RegularPapers"
+      ],
+      "aliases": [
+        "IEEE Transactions on Circuits and Systems I Regular Papers",
+        "TCAS-I",
+        "TCAS1"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Circuits and Systems II-Express Briefs"
+      ],
+      "aliases": [
+        "TCAS-II",
+        "TCAS2"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Transactions on Circuits and Systems for Video Technology"
+      ],
+      "aliases": [
+        "TCSVT"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Communications"
+      ],
+      "aliases": [
+        "TCOM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Computers"
+      ],
+      "aliases": [
+        "IEEE TC",
+        "TC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Computer-Aided Design of Integrated Circuits and Systems"
+      ],
+      "aliases": [
+        "TCAD"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Dependable and Secure Computing"
+      ],
+      "aliases": [
+        "TDSC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Engineering Management"
+      ],
+      "aliases": [
+        "TEM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Evolutionary Computation"
+      ],
+      "aliases": [
+        "TEC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Fuzzy Systems"
+      ],
+      "aliases": [
+        "TFS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Geoscience and Remote Sensing"
+      ],
+      "aliases": [
+        "TGRS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Image Processing"
+      ],
+      "aliases": [
+        "TIP"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Industrial Electronics"
+      ],
+      "aliases": [
+        "TIE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Information Forensics and Security"
+      ],
+      "aliases": [
+        "TIFS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Information Technology in Biomedicine"
+      ],
+      "aliases": [
+        "IEEE Journal of Biomedical and Health Informatics",
+        "J-BHI",
+        "JBHI",
+        "TITB"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Information Theory"
+      ],
+      "aliases": [
+        "TIT"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Knowledge and Data Engineering"
+      ],
+      "aliases": [
+        "TKDE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Medical Imaging"
+      ],
+      "aliases": [
+        "TMI"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Mobile Computing"
+      ],
+      "aliases": [
+        "TMC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Multimedia"
+      ],
+      "aliases": [
+        "TMM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Neural Networks"
+      ],
+      "aliases": [
+        "IEEE Transactions on Neural Networks and Learning Systems",
+        "TNN",
+        "TNNLS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE/ACM Trans. on Networking"
+      ],
+      "aliases": [
+        "TON"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Parallel and Distributed Systems"
+      ],
+      "aliases": [
+        "TPDS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Pattern Analysis and Machine Intelligence"
+      ],
+      "aliases": [
+        "IEEE TPAMI",
+        "PAMI",
+        "TPAMI"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Reliability"
+      ],
+      "aliases": [
+        "TR"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on ROBOTICS"
+      ],
+      "aliases": [
+        "T-RO",
+        "TRO"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Robotics and Automation"
+      ],
+      "aliases": [
+        "TRA"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Signal Processing"
+      ],
+      "aliases": [
+        "TSP"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Software Engineering"
+      ],
+      "aliases": [
+        "TSE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Systems, Man and Cybernetics, Part A"
+      ],
+      "aliases": [
+        "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+        "TSMC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Systems, Man and Cybernetics, Part B"
+      ],
+      "aliases": [
+        "IEEE Transactions on Cybernetics",
+        "TCYB"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Vehicular Technology"
+      ],
+      "aliases": [
+        "TVT"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Very Large Scale Integration"
+      ],
+      "aliases": [
+        "IEEE Transactions on Very Large Scale Integration Systems",
+        "TVLSI"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Visualization and Computer Graphics"
+      ],
+      "aliases": [
+        "TVCG"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Wireless Communications"
+      ],
+      "aliases": [
+        "TWC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Intelligent Transportation Systems"
+      ],
+      "aliases": [
+        "TITS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Biomedical Circuits and Systems"
+      ],
+      "aliases": [
+        "TBCAS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Services Computing"
+      ],
+      "aliases": [
+        "TSC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Transactions on Network Science and Engineering"
+      ],
+      "aliases": [
+        "TNSE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Transactions on Industrial Informatics"
+      ],
+      "aliases": [
+        "TII"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Computer Vision and Image Understanding"
+      ],
+      "aliases": [
+        "CVIU"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Future Generation Computer Systems"
+      ],
+      "aliases": [
+        "FGCS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Proceedings of National Academy of Sciences of the United States of America"
+      ],
+      "aliases": [
+        "PNAS",
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "SIAM Journal on Computing"
+      ],
+      "aliases": [
+        "SICOMP",
+        "SJCOMP"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "VLDB Journal"
+      ],
+      "aliases": [
+        "The VLDB Journal",
+        "VLDBJ"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "ACM Transactions on Intelligent Systems and Technology"
+      ],
+      "aliases": [
+        "TIST"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Communications of the ACM"
+      ],
+      "aliases": [
+        "CACM"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Computer"
+      ],
+      "aliases": [
+        "IEEE Computer"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Transactions on Games"
+      ],
+      "aliases": [
+        "IEEE TG",
+        "IEEE Transactions on Computational Intelligence and AI in Games",
+        "TCIAIG"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Trans. on Systems, Man and Cybernetics, Part C"
+      ],
+      "aliases": [
+        "IEEE Transactions on Human-Machine Systems",
+        "THMS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Transactions on Cloud Computing"
+      ],
+      "aliases": [
+        "TCC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IEEE Transactions on Computational Imaging"
+      ],
+      "aliases": [
+        "TCI"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "International Journal of Computer Vision"
+      ],
+      "aliases": [
+        "IJCV"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Journal of Computer and System Sciences"
+      ],
+      "aliases": [
+        "JCSS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Journal of Parallel and Distributed Computing"
+      ],
+      "aliases": [
+        "JPDC"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Journal of Information Science and Engineering"
+      ],
+      "aliases": [
+        "JISE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Theoretical Computer Science"
+      ],
+      "aliases": [
+        "TCS"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Expert Systems with Applications"
+      ],
+      "aliases": [
+        "ESWA"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "International Journal of Robotics Research"
+      ],
+      "aliases": [
+        "IJRR"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies"
+      ],
+      "aliases": [
+        "IMWUT",
+        "PACM IMWUT"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "International Computer Games Association"
+      ],
+      "aliases": [
+        "ICGA Journal"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "PLOS ONE"
+      ],
+      "aliases": [
+        "PLOS One",
+        "PLoS ONE"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "G3: Genes, Genomes, Genetics"
+      ],
+      "aliases": [
+        "G3"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "IET The Journal of Engineering"
+      ],
+      "aliases": [
+        "The Journal of Engineering"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Journal of Machine Learning Research"
+      ],
+      "aliases": [
+        "JMLR"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Journal of Artificial Intelligence Research"
+      ],
+      "aliases": [
+        "JAIR"
+      ],
+      "paths": []
+    },
+    {
+      "kind": "journal",
+      "targets": [
+        "Nature Communications"
+      ],
+      "aliases": [
+        "Nat Commun"
+      ],
+      "paths": []
+    }
+  ]
+}

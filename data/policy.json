@@ -1,0 +1,155 @@
+{
+  "description": "人工核對兩份原始 PDF 與流程圖；移除 JCR 分支，保留例外、負面清單及 C 級索引收錄條件。",
+  "documents": {
+    "policy": {
+      "filename": "博士班期刊論文類別認定辦法1130109.pdf",
+      "sha256": "f664f4533886c76c9beb2aba47af0d757e463e4079ffb1fbe117894790235bae"
+    },
+    "exceptions": {
+      "filename": "點數例外期刊列表.pdf",
+      "sha256": "fa65f27e5a5814f0c1271b6a86d3a782d739e589c81312d13461897a600eef43"
+    }
+  },
+  "negative": {
+    "A": [
+      "ACS Omega",
+      "AIP Advances",
+      "Biology Open",
+      "BMJ Open",
+      "De Gruyter Open imprint",
+      "FEBS Open Bio",
+      "G3: Genes, Genomes, Genetics",
+      "Heliyon (Elsevier)",
+      "IEEE Access",
+      "IET The Journal of Engineering",
+      "Medicine (Lippincott Williams & Wilkins journal)",
+      "Open Library of Humanities",
+      "PeerJ",
+      "PLOS ONE",
+      "Royal Society Open Science",
+      "RSC Advances",
+      "SAGE Open",
+      "Scientific Reports"
+    ],
+    "B": [
+      "Expert Systems with Applications"
+    ]
+  },
+  "exceptions": [
+    {
+      "name": "IEEE Trans. on Consumer Electronics",
+      "item": 1,
+      "result": "1.0 點（依例外列表直接指定，不換算成 A／B／C 級）",
+      "aliases": [
+        "IEEE TCE",
+        "TCE"
+      ]
+    },
+    {
+      "name": "WSEAS Transactions on Circuits and Systems",
+      "item": 2,
+      "result": "95.9.21 日前被接受者 2.0 點；95.9.21 日後被接受者 0 點；該日當天原文未明定，須另行確認。",
+      "aliases": []
+    },
+    {
+      "name": "WSEAS Transactions on Communications",
+      "item": 2,
+      "result": "95.9.21 日前被接受者 2.0 點；95.9.21 日後被接受者 0 點；該日當天原文未明定，須另行確認。",
+      "aliases": []
+    },
+    {
+      "name": "WSEAS Transactions on Computers",
+      "item": 2,
+      "result": "95.9.21 日前被接受者 2.0 點；95.9.21 日後被接受者 0 點；該日當天原文未明定，須另行確認。",
+      "aliases": []
+    },
+    {
+      "name": "WSEAS Transactions on Electronics",
+      "item": 2,
+      "result": "95.9.21 日前被接受者 2.0 點；95.9.21 日後被接受者 0 點；該日當天原文未明定，須另行確認。",
+      "aliases": []
+    },
+    {
+      "name": "WSEAS Transactions on Information Science and Applications",
+      "item": 2,
+      "result": "95.9.21 日前被接受者 2.0 點；95.9.21 日後被接受者 0 點；該日當天原文未明定，須另行確認。",
+      "aliases": []
+    },
+    {
+      "name": "WSEAS Transactions on Mathematics",
+      "item": 2,
+      "result": "95.9.21 日前被接受者 2.0 點；95.9.21 日後被接受者 0 點；該日當天原文未明定，須另行確認。",
+      "aliases": []
+    },
+    {
+      "name": "Journal of Internet Technology",
+      "item": 3,
+      "result": "不計入畢業點數",
+      "aliases": [
+        "JIT"
+      ]
+    },
+    {
+      "name": "International Journal of Network Security",
+      "item": 4,
+      "result": "不計入畢業點數",
+      "aliases": [
+        "IJNS"
+      ]
+    },
+    {
+      "name": "Journal of Information Technology and Applications",
+      "item": 5,
+      "result": "不計入畢業點數",
+      "aliases": [
+        "JITA"
+      ]
+    },
+    {
+      "name": "Tamkang Journal of Science and Engineering",
+      "item": 6,
+      "result": "不計入畢業點數",
+      "aliases": [
+        "TKJSE"
+      ]
+    },
+    {
+      "name": "Journal of Computers",
+      "item": 7,
+      "result": "不計入畢業點數",
+      "aliases": [
+        "JOC"
+      ]
+    },
+    {
+      "name": "Journal of Discrete Mathematical Science & Cryptography",
+      "item": 8,
+      "result": "不計入畢業點數",
+      "aliases": []
+    },
+    {
+      "name": "Lecture Notes in Artificial Intelligence",
+      "item": 9,
+      "result": "不歸類為期刊",
+      "aliases": [
+        "LNAI"
+      ]
+    },
+    {
+      "name": "Lecture Notes in Computer Science",
+      "item": 10,
+      "result": "不歸類為期刊",
+      "aliases": [
+        "LNCS"
+      ]
+    },
+    {
+      "name": "Lecture Notes in ………",
+      "item": 11,
+      "result": "不歸類為期刊；適用 Lecture Notes in 系列",
+      "aliases": [],
+      "match_prefix": "Lecture Notes in"
+    }
+  ],
+  "indexed_journals": []
+}

@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+ctconjou.sqlite3
+ctconjou.sqlite3-*
+.ctconjou-*.sqlite3*

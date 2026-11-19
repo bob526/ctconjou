@@ -1,0 +1,45 @@
+{
+  "note": "SCI 已併入 SCIE；不使用 ESCI 或 CPCI 作為 C 級資格。會議 C 級為使用者指定的擴充，限 EI 明列的該屆論文集。",
+  "sources": [
+    {
+      "index": "SCIE",
+      "filename": "SCIE_202608.csv",
+      "source_date": "2026-08",
+      "downloaded_at": "2026-11-19",
+      "sha256": "2bd26f593b42ec495dc2882b13afdbd5ce7a624479f6c9dd9528fe0a4704b3a6",
+      "official_url": "https://mjl.clarivate.com/collection-list-downloads",
+      "download_url": "https://raw.githubusercontent.com/wosaide/wosaide-journal-lists/49cd56e0620429f2c7120e3821f2f18608d1ea21/WOS/SCIE.csv",
+      "provenance": "Clarivate 清單的公開鏡像 wosaide/wosaide-journal-lists，commit 49cd56e0620429f2c7120e3821f2f18608d1ea21；非即時官方查詢"
+    },
+    {
+      "index": "SSCI",
+      "filename": "SSCI_202608.csv",
+      "source_date": "2026-08",
+      "downloaded_at": "2026-11-19",
+      "sha256": "277e9182a188ccae546691797686d2aed8e0ad445c5b1cd5eb07902f9b0d87f7",
+      "official_url": "https://mjl.clarivate.com/collection-list-downloads",
+      "download_url": "https://raw.githubusercontent.com/wosaide/wosaide-journal-lists/49cd56e0620429f2c7120e3821f2f18608d1ea21/WOS/SSCI.csv",
+      "provenance": "Clarivate 清單的公開鏡像 wosaide/wosaide-journal-lists，commit 49cd56e0620429f2c7120e3821f2f18608d1ea21；非即時官方查詢"
+    },
+    {
+      "index": "A&HCI",
+      "filename": "AHCI_202608.csv",
+      "source_date": "2026-08",
+      "downloaded_at": "2026-11-19",
+      "sha256": "be755b21215cfa776c45b00e508ac851eb263b107d79af27dbba6367958a8115",
+      "official_url": "https://mjl.clarivate.com/collection-list-downloads",
+      "download_url": "https://raw.githubusercontent.com/wosaide/wosaide-journal-lists/49cd56e0620429f2c7120e3821f2f18608d1ea21/WOS/AHCI.csv",
+      "provenance": "Clarivate 清單的公開鏡像 wosaide/wosaide-journal-lists，commit 49cd56e0620429f2c7120e3821f2f18608d1ea21；非即時官方查詢"
+    },
+    {
+      "index": "EI",
+      "filename": "EI_20260807.xlsx",
+      "source_date": "2026-08-07",
+      "downloaded_at": "2026-11-19",
+      "sha256": "5f54be62a89d8fd7c74989b081acba363a0e3e23fa64213c2d1ef6851f0b1d39",
+      "official_url": "https://www.elsevier.com/products/engineering-village/databases/compendex",
+      "download_url": "https://assets.ctfassets.net/o78em1y1w4i4/1vOKA5ELqWIoXeukEI0KPk/25a74b602fc5149a096bd87bf7d9c5e1/COMPENDEX_Source-list-082026.xlsx",
+      "provenance": "Elsevier 官方下載"
+    }
+  ]
+}

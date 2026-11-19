@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""查詢系上認定的期刊與會議。"""
+from ctconjou_lib.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
